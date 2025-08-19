@@ -125,27 +125,6 @@ I'm a **Senior Full-Stack Developer** based in Bangalore, specializing in **back
   
 </div>
 
-## 🎯 Key Specializations
-
-**Backend Excellence**
-- RESTful & GraphQL API development
-- Database design and optimization
-- Caching strategies with Redis
-- Message queuing with Kafka
-
-**Cloud & DevOps**
-- AWS cloud services integration
-- Container orchestration
-- CI/CD pipeline automation
-- Infrastructure as Code
-
-**E-commerce Solutions**
-- Shopify app development
-- Payment gateway integrations
-- Inventory management systems
-- Order processing automation
-
----
 
 <div align="center">
   
